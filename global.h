@@ -41,7 +41,7 @@
 #define HELP10 "[Arrow Keys] and [ENTER]-> Navigate periodic tiles \0"
 #define HELP11 "[C]-> Display color key | ALT + I -> Category info \0"
 #define HELP12 "[ALT + A] -> About      | ALT + L -> Elements List \0"
-#define HELP13 "[ALT + S] OR [CTRL+S]->Search for a specfic element\0"
+#define HELP13 "[ALT + S]|[CTRL+S]->Search for a specific element  \0"
 #define HELP14 "[ESC] or [CTRL + C] or [ALT+X] -> Exit program     \0"
 #define HELP15 "[S] Hide/Show table | CTRL or ALT may be used.     \0"
 #define HELP16 "___________________________________________________\0"
